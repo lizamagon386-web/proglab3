@@ -1,3 +1,6 @@
+/**
+ *
+ */
 public class Hill extends Placeable implements NotAlive {
     private final int height;
 

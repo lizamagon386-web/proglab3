@@ -1,3 +1,7 @@
+/**
+ *
+ */
+
 import java.util.ArrayList;
 import java.util.List;
 
@@ -39,7 +43,7 @@ public class Me extends Placeable implements Alive, Tickable {
             items.add(World.island.house.getItem(ItemType.TRUBA));
             return;
         }
-        if (getX() != World.island.getViewHill().getX() || getY() != World.island.getViewHill().getY()) {git config --global user.name "Liza"
+        if (getX() != World.island.getViewHill().getX() || getY() != World.island.getViewHill().getY()){
             this.setX(World.island.getViewHill().getX());
             this.setY(World.island.getViewHill().getY());
             System.out.println("Подошел к холму");

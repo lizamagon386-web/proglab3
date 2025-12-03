@@ -1,3 +1,6 @@
+/**
+ *
+ */
 public abstract class Placeable {
     private int x;
     private int y;
