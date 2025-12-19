@@ -6,7 +6,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class Island extends Placeable implements NotAlive{
-    private final int radius;
+    public final int radius;
     private final String name;
 
     private final List<Hill> hills = new ArrayList<>();
@@ -26,9 +26,9 @@ public class Island extends Placeable implements NotAlive{
             hills.add(new Hill(hillX, hillY, hillHeight));
         }
 
-        for (Hill hill : hills) {
-            System.out.println("Hill at (" + hill.getX() + ", " + hill.getY() + ") with height " + hill.getHeight());
-        }
+//        for (Hill hill : hills) {
+//            System.out.println("Hill at (" + hill.getX() + ", " + hill.getY() + ") with height " + hill.getHeight());
+//        }
     }
     public Hill getViewHill (){
         return hills.get(0);
@@ -36,11 +36,11 @@ public class Island extends Placeable implements NotAlive{
 
     @Override
     public void setX(int x) {
-        throw new RuntimeException("Cannot move island");
+        throw new CannotMoveException();
     }
 
     @Override
     public void setY(int y) {
-        throw new RuntimeException("Cannot move island");
+        throw new CannotMoveException();
     }
 }

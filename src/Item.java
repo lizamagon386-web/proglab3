@@ -6,4 +6,5 @@ public class Item implements NotAlive {
     public Item (ItemType type){
         this.type = type;
     }
+
 }
